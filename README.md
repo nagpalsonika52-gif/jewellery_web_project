@@ -1,0 +1,1 @@
+# jewellery_web_project
