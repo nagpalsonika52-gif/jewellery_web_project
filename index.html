@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURELIA &mdash; Fine Jewellery Atelier</title>
+  <meta name="description" content="Aurelia Fine Jewellery Atelier. Handcrafted 18k recycled gold, platinum, and ethically sourced gemstones.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    Complimentary Insured Express Delivery &amp; Lifetime Atelier Care
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Aurelia Home">
+        <span class="brand-logo-main">AURELIA</span>
+        <span class="brand-logo-sub">Fine Jewellery</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="products.html" class="nav-link">Collection</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="bag-trigger" data-open-bag aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="bag-count" data-bag-count>0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-link active">Home</a>
+    <a href="products.html" class="nav-link">Collection (8 Pieces)</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="contact.html" class="nav-link">Contact Us</a>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Autumn / Winter Atelier Edition</span>
+          <h1>Heirloom Craft,<br>Shaped by Light.</h1>
+          <p class="lead">
+            Sculptural rings, luminous pendants, and hand-forged gold cuffs crafted in small batches from 100% recycled precious metals and conflict-free stones.
+          </p>
+          <div class="hero-actions">
+            <a href="products.html" class="btn btn-primary">Explore Collection</a>
+            <a href="about.html" class="btn btn-secondary">Inside the Atelier</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-value">18k</div>
+              <div class="metric-label">Recycled Solid Gold</div>
+            </div>
+            <div>
+              <div class="metric-value">GIA</div>
+              <div class="metric-label">Certified Diamonds</div>
+            </div>
+            <div>
+              <div class="metric-value">Lifetime</div>
+              <div class="metric-label">Cleaning &amp; Prong Care</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="assets/images/hero.jpg" alt="Aurelia 18k gold solitaire ring and delicate chain necklace on warm travertine stone">
+            <div class="hero-floating-badge">
+              <strong>Lumière Capsule</strong>
+              <span>8 Hand-Numbered Designs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Pillars -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <polygon points="12 2 19 9 12 22 5 9 12 2"></polygon>
+              </svg>
+            </div>
+            <h3>Traceable Stones</h3>
+            <p>Every diamond and coloured sapphire is individually selected for cut proportion and ethical provenance.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 7v5l3 2"></path>
+              </svg>
+            </div>
+            <h3>Small-Batch Benchwork</h3>
+            <p>Master goldsmiths shape, solder, and hand-polish each piece over several days in our Florence and Milan ateliers.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Lifetime Care</h3>
+            <p>Enjoy complimentary annual ultrasonic cleaning, stone-setting checks, and surface refinishing for life.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="8" width="18" height="12" rx="2"></rect>
+                <path d="M7 8V6a5 5 0 0 1 10 0v2"></path>
+              </svg>
+            </div>
+            <h3>Private Consultations</h3>
+            <p>Book an in-salon or virtual appointment for bridal styling, sizing, and bespoke heirloom commissions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Creations -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Highlights</span>
+            <h2>Signature Pieces</h2>
+          </div>
+          <a href="products.html" class="btn btn-secondary">View All 8 Pieces</a>
+        </div>
+
+        <div class="products-grid" id="featured-products-grid">
+          <!-- Populated dynamically from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Atelier Story Teaser -->
+    <section class="section section-alt">
+      <div class="container split-section">
+        <div class="split-media">
+          <img src="assets/images/atelier.jpg" alt="Master goldsmith setting a gemstone on a traditional wooden workbench">
+        </div>
+        <div class="split-content">
+          <span class="eyebrow">The Maison</span>
+          <h2>Quiet Luxury,<br>Forged by Hand.</h2>
+          <p class="lead">
+            Founded in 2014, Aurelia pairs architectural clarity with the warmth of traditional European goldsmithing.
+          </p>
+          <p style="color:var(--text-secondary);">
+            We reject hurried mass production. Each ring, pendant, and cuff begins as a hand-carved wax study before being cast in certified recycled gold and refined under a jeweler's loupe.
+          </p>
+          <div style="margin-top:1.75rem;">
+            <a href="about.html" class="btn btn-primary">Read Our Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote Banner -->
+    <section class="quote-banner">
+      <div class="container">
+        <blockquote>
+          &ldquo;True jewellery is never merely worn for a season&mdash;it collects light, memory, and quiet permanence across generations.&rdquo;
+        </blockquote>
+        <cite>&mdash; Clara Bellini, Founder &amp; Creative Director</cite>
+      </div>
+    </section>
+
+    <!-- Appointment CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-centered" style="margin-bottom:0;">
+          <span class="eyebrow">Bespoke &amp; Bridal</span>
+          <h2>Visit the Flagship Salon</h2>
+          <p class="lead" style="margin-top:0.85rem; margin-bottom:1.75rem;">
+            Experience the full eight-piece collection in person or consult with our gemologists on a custom ring design.
+          </p>
+          <a href="contact.html" class="btn btn-gold">Book a Private Viewing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-logo-main">AURELIA</span>
+            <span class="brand-logo-sub">Fine Jewellery</span>
+          </a>
+          <p>
+            Independent fine jewellery house dedicated to architectural silhouettes, traceable gemstones, and enduring hand craftsmanship.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Collection (8 Pieces)</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?category=Rings">Rings</a></li>
+            <li><a href="products.html?category=Necklaces">Necklaces</a></li>
+            <li><a href="products.html?category=Earrings">Earrings</a></li>
+            <li><a href="products.html?category=Bracelets">Bracelets</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Private List</h4>
+          <p style="font-size:0.86rem; color:rgba(250,248,245,0.72);">
+            Receive invitations to private trunk shows and new atelier releases.
+          </p>
+          <form class="newsletter-form" novalidate>
+            <input type="email" class="newsletter-input" placeholder="Email address" aria-label="Email address for newsletter">
+            <button type="submit" class="btn btn-gold btn-sm">Join</button>
+          </form>
+          <p class="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Aurelia Fine Jewellery Atelier. All rights reserved.</span>
+        <span>742 Mercer Street, Suite 4B &middot; Tue&ndash;Sat 10:00&ndash;18:30</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="bag-drawer" id="bag-drawer" aria-hidden="true" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h3 class="serif" style="font-size:1.5rem;">Your Bag</h3>
+      <button type="button" class="drawer-close" id="bag-close-btn" aria-label="Close bag">&times;</button>
+    </div>
+    <div class="drawer-body" id="bag-drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="bag-subtotal-row">
+        <span>Estimated Subtotal</span>
+        <span id="bag-subtotal">$0</span>
+      </div>
+      <p class="bag-note">Complimentary insured courier delivery &amp; signature presentation box included.</p>
+      <button type="button" class="btn btn-primary" style="width:100%;" id="bag-checkout-btn">Request Reservation</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="modal-backdrop"></div>
+  <div class="quickview-modal" id="quickview-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Product Quick View">
+    <div id="quickview-content"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+scp -i "C:\path\to\your-key.pem" "C:\path\to\aurelia-ec2-website.zip" ubuntu@http://98.80.11.209/:/home/ubuntu/

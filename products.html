@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection (8 Pieces) &mdash; AURELIA Fine Jewellery</title>
+  <meta name="description" content="Explore Aurelia's 8 signature fine jewellery pieces across rings, necklaces, earrings, and bracelets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    Complimentary Insured Express Delivery &amp; Lifetime Atelier Care
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Aurelia Home">
+        <span class="brand-logo-main">AURELIA</span>
+        <span class="brand-logo-sub">Fine Jewellery</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link active">Collection</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="bag-trigger" data-open-bag aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="bag-count" data-bag-count>0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="products.html" class="nav-link active">Collection (8 Pieces)</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="contact.html" class="nav-link">Contact Us</a>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Collection</span>
+        </nav>
+        <span class="eyebrow">Atelier Catalogue</span>
+        <h1>The Signature Collection</h1>
+        <p class="lead">
+          Eight timeless designs in solid 18k gold and 950 platinum, available in made-to-order sizing with complimentary insured delivery.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter jewellery by category">
+            <button type="button" class="filter-tab active" data-category="All">All (8)</button>
+            <button type="button" class="filter-tab" data-category="Rings">Rings (3)</button>
+            <button type="button" class="filter-tab" data-category="Necklaces">Necklaces (2)</button>
+            <button type="button" class="filter-tab" data-category="Earrings">Earrings (2)</button>
+            <button type="button" class="filter-tab" data-category="Bracelets">Bracelets (1)</button>
+          </div>
+
+          <div class="catalog-controls">
+            <span class="catalog-count" id="catalog-count">Showing 8 of 8 pieces</span>
+            <select id="catalog-sort" class="sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Curated Order</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="catalog-products-grid">
+          <!-- Populated dynamically with all 8 products from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container split-section">
+        <div class="split-content">
+          <span class="eyebrow">Sizing &amp; Bespoke Modifications</span>
+          <h2>Tailored to Your Hand &amp; Story</h2>
+          <p class="lead">
+            Every piece in our eight-piece collection can be customized in 18k yellow, rose, or white gold, or platinum upon request.
+          </p>
+          <p style="color:var(--text-secondary);">
+            Unsure of your ring size or chain length? Request a complimentary brass ring sizer or schedule a private consultation with our gemologists.
+          </p>
+          <div style="margin-top:1.75rem;">
+            <a href="contact.html" class="btn btn-primary">Request Custom Sizing</a>
+          </div>
+        </div>
+
+        <div class="split-media">
+          <img src="assets/images/atelier.jpg" alt="Handcrafted fine jewellery sizing and inspection in the Aurelia atelier">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-logo-main">AURELIA</span>
+            <span class="brand-logo-sub">Fine Jewellery</span>
+          </a>
+          <p>
+            Independent fine jewellery house dedicated to architectural silhouettes, traceable gemstones, and enduring hand craftsmanship.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Collection (8 Pieces)</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?category=Rings">Rings</a></li>
+            <li><a href="products.html?category=Necklaces">Necklaces</a></li>
+            <li><a href="products.html?category=Earrings">Earrings</a></li>
+            <li><a href="products.html?category=Bracelets">Bracelets</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Private List</h4>
+          <p style="font-size:0.86rem; color:rgba(250,248,245,0.72);">
+            Receive invitations to private trunk shows and new atelier releases.
+          </p>
+          <form class="newsletter-form" novalidate>
+            <input type="email" class="newsletter-input" placeholder="Email address" aria-label="Email address for newsletter">
+            <button type="submit" class="btn btn-gold btn-sm">Join</button>
+          </form>
+          <p class="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Aurelia Fine Jewellery Atelier. All rights reserved.</span>
+        <span>742 Mercer Street, Suite 4B &middot; Tue&ndash;Sat 10:00&ndash;18:30</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="bag-drawer" id="bag-drawer" aria-hidden="true" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h3 class="serif" style="font-size:1.5rem;">Your Bag</h3>
+      <button type="button" class="drawer-close" id="bag-close-btn" aria-label="Close bag">&times;</button>
+    </div>
+    <div class="drawer-body" id="bag-drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="bag-subtotal-row">
+        <span>Estimated Subtotal</span>
+        <span id="bag-subtotal">$0</span>
+      </div>
+      <p class="bag-note">Complimentary insured courier delivery &amp; signature presentation box included.</p>
+      <button type="button" class="btn btn-primary" style="width:100%;" id="bag-checkout-btn">Request Reservation</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="modal-backdrop"></div>
+  <div class="quickview-modal" id="quickview-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Product Quick View">
+    <div id="quickview-content"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
